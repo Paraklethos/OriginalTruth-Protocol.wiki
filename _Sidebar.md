@@ -5,6 +5,6 @@
 * [[The-CIS-Economy]]
 
 ### 🛠️ Links
-* [Main Repository](Ваша-ссылка-на-главную)
-* [Active Issues](Ваша-ссылка-на-issues)
-* [Discussions](Ваша-ссылка-на-discussions)
+* [Main Repository](https://github.com/Paraklethos/OriginalTruth-Protocol)
+* [Active Issues](https://github.com/Paraklethos/OriginalTruth-Protocol/issues)
+* [Discussions](https://github.com/Paraklethos/OriginalTruth-Protocol/discussions)
